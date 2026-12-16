@@ -3,7 +3,7 @@
 # Hi, I'm Rishan Manna 👋
 
 **B.Tech CSE (Cybersecurity & Digital Forensics) @ VIT Bhopal University**  
-*IoT & Embedded Systems Builder · Wireless Security Enthusiast · Edge AI · Public Speaker*
+*Founder & President, "The Voices" · Electronics & IoT Lead, AI Club · Embedded & Edge AI Builder*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishan_Manna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishan-manna-626715261)
 [![Kaggle](https://img.shields.io/badge/Kaggle-rishanmanna-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/rishanmanna)
@@ -15,12 +15,29 @@
 
 ## About Me
 
-I'm an undergraduate Computer Science student specializing in **Cybersecurity & Digital Forensics** at **VIT Bhopal University**. I enjoy bridging software and hardware—building low-power ESP32/ESP8266 IoT devices, wireless auditing tools, Raspberry Pi homelab infrastructure, and practical Python/AI applications.
+I'm an undergraduate Computer Science student specializing in **Cybersecurity & Digital Forensics** at **VIT Bhopal University**. I enjoy bridging software and hardware—building low-power IoT devices, wireless auditing tools, Raspberry Pi homelab infrastructure, and practical Edge AI applications.
 
-- 🔐 **Security & Networking:** Wireless auditing (802.11 / BLE / 2.4 GHz), NLP spam detection, and network-attached storage administration
-- 🛠️ **Hardware:** ESP32 (WROOM-32U), ESP8266, Raspberry Pi 5, NVIDIA Jetson Nano, and Pixhawk
-- 💻 **Software & Edge AI:** Python, C/C++, TypeScript/React, Flask, YOLOv8, Scikit-Learn, and Linux tooling
-- 🎙️ **Public Speaking:** Public Speaker & Anchor at VIT Bhopal University
+- 🔐 **Cybersecurity & Forensics:** File System Analysis (`FAT32`, `NTFS`), Memory Investigation (`Volatility`), Wireless Auditing, and Network Packet Tracing
+- 🛠️ **Hardware:** `Raspberry Pi 5`, `ESP32`, `ESP8266`, `ATmega328P`, `NVIDIA Jetson Nano`, and `Pixhawk`
+- 💻 **Software & Edge AI:** Python, C++, MySQL, HTML/TypeScript/React, Flask, YOLOv8 Nano, Scikit-Learn, and Linux tooling
+
+---
+
+## Leadership & Speaking
+
+- 🎙️ **Founder & President, "The Voices" (Public Speaking and Anchoring Club)** — *VIT Bhopal University (Apr 2026 – Present)*  
+  Founded and lead the university's public speaking club, establishing recruitment protocols, hosting campus events, and authoring anchoring scripts.
+- 🎬 **Event Director & Lead Organizer, IGNITE 2026** — *VIT Bhopal University (Aug 2026)*  
+  Directed logistics, administrative permissions, team rosters, and stage execution for the university's Freshers' Welcome Ceremony.
+- ⚡ **Lead, Electronics & IoT Team, AI Club** — *VIT Bhopal University (Apr 2026 – Present)*  
+  Led hands-on workshops and mentored peers in circuit design, component-level troubleshooting, and hardware diagnostics.
+
+---
+
+## Achievements
+
+- 🏆 **1st Place (Hardware Track):** Won a national 36-hour hackathon for building the Automated Energy-Saving System using a YOLOv8 Nano vision model *(Aug 2026)*.
+- 🥇 **State Topper & National Finalist:** Represented the state at the national level in Delhi for the CBSE National Science Exhibition *(2023–2024)*.
 
 ---
 
@@ -29,6 +46,7 @@ I'm an undergraduate Computer Science student specializing in **Cybersecurity & 
 ### Languages & Software
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
@@ -36,9 +54,10 @@ I'm an undergraduate Computer Science student specializing in **Cybersecurity & 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ### Hardware (Microcontrollers & Microprocessors)
+![Raspberry Pi 5](https://img.shields.io/badge/Raspberry_Pi_5-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Raspberry Pi 5](https://img.shields.io/badge/Raspberry_Pi_5-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![ATmega328P](https://img.shields.io/badge/ATmega328P-00979D?style=flat-square&logo=microchip&logoColor=white)
 ![NVIDIA Jetson Nano](https://img.shields.io/badge/NVIDIA_Jetson_Nano-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![Pixhawk](https://img.shields.io/badge/Pixhawk-1E88E5?style=flat-square)
 
