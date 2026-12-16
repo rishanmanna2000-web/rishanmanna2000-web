@@ -34,7 +34,7 @@ I'm an undergraduate Computer Science student specializing in **Cybersecurity & 
 
 ## Achievements
 
-- 🏆 **1st Place (Hardware Track):** Won a national 36-hour hackathon for building the Automated Energy-Saving System using a YOLOv8 Nano vision model *(Aug 2026)*.
+- 🏆 **1st Place (Hardware Track):** Won a national 36-hour hackathon for building the [**AI-Energy-Saving-System**](https://github.com/rishanmanna2000-web/AI-Energy-Saving-System) using a YOLOv8 Nano vision model *(Aug 2026)*.
 - 🥇 **State Topper & National Finalist:** Represented the state at the national level in Delhi for the CBSE National Science Exhibition *(2023–2024)*.
 
 ---
