@@ -18,9 +18,9 @@
 I'm an undergraduate Computer Science student specializing in **Cybersecurity & Digital Forensics** at **VIT Bhopal University**. I enjoy bridging software and hardware—building low-power ESP32/ESP8266 IoT devices, wireless auditing tools, Raspberry Pi homelab infrastructure, and practical Python/AI applications.
 
 - 🔐 **Security & Networking:** Wireless auditing (802.11 / BLE / 2.4 GHz), NLP spam detection, and network-attached storage administration
-- 🛠️ **Embedded & IoT:** ESP32, ESP8266, Raspberry Pi 5, MFRC522 RFID, AD9833 DDS, ILI9341/SSD1306 displays, and PCB/circuit prototyping
+- 🛠️ **Hardware:** ESP32 (WROOM-32U), ESP8266, Raspberry Pi 5, NVIDIA Jetson Nano, and Pixhawk
 - 💻 **Software & Edge AI:** Python, C/C++, TypeScript/React, Flask, YOLOv8, Scikit-Learn, and Linux tooling
-- 🎙️ **Leadership & Speaking:** Public Speaker & Student Digital Ambassador at VIT Bhopal University
+- 🎙️ **Public Speaking:** Public Speaker & Anchor at VIT Bhopal University
 
 ---
 
@@ -35,12 +35,12 @@ I'm an undergraduate Computer Science student specializing in **Cybersecurity & 
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-### Embedded, IoT & Homelab
+### Hardware (Microcontrollers & Microprocessors)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi_5-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![OpenMediaVault](https://img.shields.io/badge/OpenMediaVault-5DACDF?style=flat-square&logo=linux&logoColor=white)
+![Raspberry Pi 5](https://img.shields.io/badge/Raspberry_Pi_5-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![NVIDIA Jetson Nano](https://img.shields.io/badge/NVIDIA_Jetson_Nano-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Pixhawk](https://img.shields.io/badge/Pixhawk-1E88E5?style=flat-square)
 
 ---
 
