@@ -27,8 +27,6 @@ I'm an undergraduate Computer Science student specializing in **Cybersecurity & 
 
 - 🎙️ **Founder & President, "The Voices" (Public Speaking and Anchoring Club)** — *VIT Bhopal University (Apr 2026 – Present)*  
   Founded and lead the university's public speaking club, establishing recruitment protocols, hosting campus events, and authoring anchoring scripts.
-- 🎬 **Event Director & Lead Organizer, IGNITE 2026** — *VIT Bhopal University (Aug 2026)*  
-  Directed logistics, administrative permissions, team rosters, and stage execution for the university's Freshers' Welcome Ceremony.
 - ⚡ **Lead, Electronics & IoT Team, AI Club** — *VIT Bhopal University (Apr 2026 – Present)*  
   Led hands-on workshops and mentored peers in circuit design, component-level troubleshooting, and hardware diagnostics.
 
