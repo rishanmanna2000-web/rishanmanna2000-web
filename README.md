@@ -5,6 +5,7 @@
 **B.Tech CSE (Cybersecurity & Digital Forensics) @ VIT Bhopal University**  
 *Founder & President, "The Voices" · Electronics & IoT Lead, AI Club · Embedded & Edge AI Builder*
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-rishanmanna.vercel.app-FF3B1D?style=for-the-badge&logo=vercel&logoColor=white)](https://rishanmanna.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rishan_Manna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rishan-manna-626715261)
 [![Kaggle](https://img.shields.io/badge/Kaggle-rishanmanna-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/rishanmanna)
 [![Email](https://img.shields.io/badge/Email-rishanmanna2000%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishanmanna2000@gmail.com)
